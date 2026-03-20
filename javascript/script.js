@@ -8,3 +8,17 @@
  * For esbuild documentation, please see:
  * https://esbuild.github.io/
  */
+
+
+document.addEventListener('DOMContentLoaded', function() {
+    const scrollButton = document.getElementById('scroll-down');
+    
+    if (scrollButton) {
+        scrollButton.addEventListener('click', function() {
+            const targetElement = document.getElementById('landing-page-content');
+            if (targetElement) {
+                targetElement.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    }
+});

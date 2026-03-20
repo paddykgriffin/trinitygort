@@ -9,7 +9,7 @@
  */
 
 ?>
-<section class="pt-20 py-10">
+<section class="pt-20 py-10" id="landing-page-content">
     <div class="container">
         <div id="welcome-<?php the_ID(); ?>" <?php post_class('dark:text-white'); ?>>
            
@@ -19,8 +19,8 @@
            </div>
           
 
-            <div class="grid md:grid-cols-2 items-center gap-16">
-                <div class="col">
+            <div class="grid lg:grid-cols-12 items-center gap-2">
+                <div class="lg:col-span-7 xl:col-span-6">
  <div <?php trinitygort_content_class('entry-content not-prose'); ?>>
                 <header class="entry-header hidden dark:text-white">
                     <?php
@@ -45,11 +45,11 @@
             </div>
             <!-- end block -->
                 </div>
-                 <div class="col text-center [&_.wp-post-image]:mx-auto [&_figure]:mb-8">
+                 <div class="lg:col-span-5 xl:col-span-6 text-center [&_.wp-post-image]:mx-auto [&_figure]:mb-8">
                       <?php trinitygort_post_thumbnail(); ?>
                       <div class="text-center">
                       
-<div class="flex flex-col md:flex-row gap-8 justify-center text-black">
+<div class="flex flex-col xl:flex-row gap-6 justify-between xl:justify-center text-black">
 
 <div class="text-center flex  items-center gap-4">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -86,7 +86,7 @@
                 <?php endif; ?>
 
 
-              <div class="mt-6 text-left md:text-center">
+              <div class="mt-6 text-left xl:text-center">
                   <a class="inline-flex group" href="<?php echo esc_attr( get_field('social_link') ); ?>">
 
 

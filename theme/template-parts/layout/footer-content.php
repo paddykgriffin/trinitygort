@@ -10,7 +10,7 @@
 ?>
 
 <footer id="colophon" class="bg-tertiary pb-8">
-	 <div class="container flex flex-col lg:flex-row md:justify-between md:items-center border-t-1 pt-8 md:px-0">
+	 <div class="container flex flex-col sm:flex-row md:justify-between md:items-center border-t-1 pt-8 sm:px-8">
 
 
 		<div class="site-copyright">
@@ -40,11 +40,11 @@
 			$trinitygort_blog_info = get_bloginfo( 'name' );
 			if ( ! empty( $trinitygort_blog_info ) ) :
 			?>
-			<div class="text-sm flex">
-				&copy;
-				<?php echo date("Y"); ?>
+			<div class="text-sm flex justify-center gap-2 text-center flex-col sm:flex-row sm:gap-0">
+				<span>&copy;
+				<?php echo date("Y"); ?></span>
 				<a class="hover:text-primar px-2"href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
-				<?php bloginfo('name'); ?> </a>.</span>
+				<?php bloginfo('name'); ?> </a></span>
 				<span class="block lg:inline pl-2 pb-2 lg:pb-0">All rights reserved</span>
 
 				
@@ -63,7 +63,7 @@
 		</div>
 		<!-- .site-copyright -->
 
-		<div class="site-credit">
+		<div class="site-credit pt-2 md:pt-0">
 			<a href="https://paddygriffin.com"
 			class="font-light text-sm  hover:text-primary transition-all duration-300 text-center md:text-left link-hover" target="_blank">
 			Site designed and developed by Paddy Griffin
