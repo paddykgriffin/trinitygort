@@ -10,7 +10,7 @@
 ?>
 
 <footer id="colophon" class="bg-tertiary pb-8">
-	 <div class="container flex flex-col lg:flex-row md:justify-between md:items-center border-t-1 pt-8 px-0">
+	 <div class="container flex flex-col lg:flex-row md:justify-between md:items-center border-t-1 pt-8 md:px-0">
 
 
 		<div class="site-copyright">
@@ -40,12 +40,12 @@
 			$trinitygort_blog_info = get_bloginfo( 'name' );
 			if ( ! empty( $trinitygort_blog_info ) ) :
 			?>
-			<div class="text-sm">
+			<div class="text-sm flex">
 				&copy;
 				<?php echo date("Y"); ?>
-				<a class="hover:text-primary"href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
+				<a class="hover:text-primar px-2"href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
 				<?php bloginfo('name'); ?> </a>.</span>
-				<span class="block lg:inline pb-2 lg:pb-0">All rights reserved</span>
+				<span class="block lg:inline pl-2 pb-2 lg:pb-0">All rights reserved</span>
 
 				
 				
