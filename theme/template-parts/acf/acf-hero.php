@@ -15,9 +15,9 @@ if ( ! empty( $hero_bg ) ) {
                 <img class="transition-all duration-300 max-w-3/4 md:max-w-full mx-auto" src="<?php echo esc_url($image['url']); ?>" alt="<?php echo esc_attr($image['alt']); ?>" />
             <?php endif; ?>
         </div>
-        <h1 class="text-3xl md:text-4xl text-white pb-12"> <?php the_field(selector: 'hero_title'); ?></h1>
+        <h1 class="text-3xl md:text-4xl text-white pb-12"> <?php the_field('hero_title'); ?></h1>
         <div class="text-[#D9D9D9] [&_p]:text-xl  [&_p]:pb-6 md:max-w-3/4 mx-auto">
-            <?php the_field(selector: 'hero_text'); ?>
+            <?php the_field('hero_text'); ?>
         </div>
         <div class="inline-flex text-center pt-6 ">
           <button class="animate-bounce duration-900 cursor-pointer" id="scroll-down">
